@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "typescript",
+      "tsconfig": "common/tsconfig.json",
+      "option": "watch",
+      "problemMatcher": ["$tsc-watch"],
+      "group": "build",
+      "label": "tsc: watch - common/tsconfig.json"
+    },
+    {
+      "type": "typescript",
+      "tsconfig": "auth/tsconfig.json",
+      "option": "watch",
+      "problemMatcher": ["$tsc-watch"],
+      "group": "build",
+      "label": "tsc: watch - auth/tsconfig.json"
+    },
+    {
+      "type": "typescript",
+      "tsconfig": "nats-test/tsconfig.json",
+      "option": "watch",
+      "problemMatcher": ["$tsc-watch"],
+      "group": "build",
+      "label": "tsc: watch - nats-test/tsconfig.json"
+    },
+    {
+      "type": "typescript",
+      "tsconfig": "orders/tsconfig.json",
+      "option": "watch",
+      "problemMatcher": ["$tsc-watch"],
+      "group": "build",
+      "label": "tsc: watch - orders/tsconfig.json"
+    },
+    {
+      "type": "typescript",
+      "tsconfig": "tickets/tsconfig.json",
+      "option": "watch",
+      "problemMatcher": ["$tsc-watch"],
+      "group": "build",
+      "label": "tsc: watch - tickets/tsconfig.json"
+    }
+  ]
+}
