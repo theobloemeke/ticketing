@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@rallycoding/common": "file:.yalc/@rallycoding/common",
+    "@rallycoding/common": "^3.0.11",
     "@types/bull": "^3.15.9",
     "bull": "^4.16.5",
     "express-validator": "^7.3.2",

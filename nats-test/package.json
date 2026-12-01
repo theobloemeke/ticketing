@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@rallycoding/common": "file:.yalc/@rallycoding/common",
+    "@rallycoding/common": "^3.0.11",
     "node-nats-streaming": "^0.3.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.6.2"
