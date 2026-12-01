@@ -6,7 +6,8 @@
   "scripts": {
     "start": "ts-node-dev --poll src/index.ts",
     "test_depr": "jest --watchAll --no-cache",
-    "test": "vitest"
+    "test": "vitest",
+    "test:ci": "vitest"
   },
   "keywords": [],
   "author": "",
