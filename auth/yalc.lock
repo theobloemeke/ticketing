@@ -1,9 +1,0 @@
-{
-  "version": "v1",
-  "packages": {
-    "@rallycoding/common": {
-      "signature": "500a218c5ff9a57ec9a47a803e8ef436",
-      "file": true
-    }
-  }
-}
